@@ -1,0 +1,50 @@
+# Node.js / Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+package-lock.json
+yarn.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build / Producción
+/build
+/dist
+/.next
+/out
+
+# Logs
+logs
+*.log
+
+# IDE / Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Base de datos (opcional)
+*.db
+*.sqlite
+*.sql
+
+# Frontend React
+/.env.local
+/public/uploads/
+
+# Backend
+/backend/.env
+/backend/logs/
